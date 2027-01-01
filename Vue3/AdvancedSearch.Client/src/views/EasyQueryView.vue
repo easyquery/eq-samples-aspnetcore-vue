@@ -50,7 +50,7 @@
                   <div class="eqv-dropdown-container">
                     <a
                       id="LoadQueryButton"
-                      href="javascript::void(0)"
+                      href="javascript:void(0)"
                       class="eqv-button eqv-drop-button"
                       >Load <span style="float: right">▼</span></a
                     >
@@ -62,16 +62,16 @@
                       >Storage <span style="float: right">▼</span></a
                     >
                     <div class="eqv-dropdown-content">
-                      <a id="NewQueryButton" href="javascript::void(0)">New query</a>
-                      <a id="SaveQueryButton" href="javascript::void(0)">Save query</a>
-                      <a id="CopyQueryButton" href="javascript::void(0)">Save query as...</a>
-                      <a id="RemoveQueryButton" href="javascript::void(0)">Remove query</a>
+                      <a id="NewQueryButton" href="javascript:void(0)">New query</a>
+                      <a id="SaveQueryButton" href="javascript:void(0)">Save query</a>
+                      <a id="CopyQueryButton" href="javascript:void(0)">Save query as...</a>
+                      <a id="RemoveQueryButton" href="javascript:void(0)">Remove query</a>
                     </div>
                   </div>
 
                   <a
                     id="FetchDataButton"
-                    href="javascript::void(0)"
+                    href="javascript:void(0)"
                     class="eqv-button eqv-button-execute"
                     >Fetch data</a
                   >

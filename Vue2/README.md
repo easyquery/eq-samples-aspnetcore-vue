@@ -11,9 +11,9 @@ Part of [EasyQuery samples for ASP.NET Core + Vue](../README.md).
 | Host | ASP.NET Core 10 |
 | UI | Vue 2 |
 | Language | C#, TypeScript |
-| EasyQuery | 7.5.0 — `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.SqlServerGate`, `Korzh.EasyQuery.DataExport` |
-| EasyData | 1.6.0 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.PdfSharp` |
-| EasyQuery.JS | `@easydata/core` 1.6.0, `@easydata/ui` 1.6.0, `@easyquery/core` 7.5.1, `@easyquery/enterprise` 7.5.1, `@easyquery/ui` 7.5.1 |
+| EasyQuery | 7.5.2 — `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.SqlServerGate`, `Korzh.EasyQuery.DataExport` |
+| EasyData | 1.7.2 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.PdfSharp` |
+| EasyQuery.JS | `@easydata/core` 1.7.2, `@easydata/ui` 1.7.2, `@easyquery/core` 7.5.2, `@easyquery/enterprise` 7.5.2, `@easyquery/ui` 7.5.2 |
 | Database | SQLite or SQL Server Express LocalDB |
 
 ## Prerequisites
